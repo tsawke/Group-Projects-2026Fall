@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # Group-Projects-2026Fall
 
 2026 年秋季创新实践 / Group Projects 的课程说明、选题介绍与表格模板。
